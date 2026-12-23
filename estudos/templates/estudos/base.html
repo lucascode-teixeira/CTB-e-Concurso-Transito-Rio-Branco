@@ -1,0 +1,41 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CTB e Concurso Trânsito Rio Branco</title>
+  <meta
+    name="description"
+    content="Estudos para concurso de fiscalização de trânsito em Rio Branco/AC: CTB (Lei 9.503/1997), questões reais de bancas, matérias-base, edital, cronograma e Diário Oficial do Acre."
+  >
+  <link rel="stylesheet" href="{% static 'estudos/css/styles.css' %}">
+</head>
+<body>
+  <header>
+    <h1>CTB e Concurso Trânsito — Rio Branco/AC</h1>
+    <p>
+      Preparação de longo prazo para concurso de fiscalização de trânsito, com
+      base no CTB (Lei nº 9.503/1997, texto compilado do Planalto) e no conteúdo
+      do Edital nº 001/2024 SEAD/DETRAN-AC (banca Instituto AOCP). Interface
+      limpa, progresso salvo neste navegador.
+    </p>
+  </header>
+
+  <nav id="nav" aria-label="Navegação principal"></nav>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer>
+    Fontes: CTB compilado (Planalto) · Edital nº 001/2024 SEAD/DETRAN-AC e
+    conteúdo programático (Instituto AOCP) · Diário Oficial do Estado do Acre
+    (diario.ac.gov.br). Progresso, marcações, plano e rascunhos ficam apenas no
+    localStorage deste navegador. Projeto pessoal de estudos — confira sempre a
+    legislação vigente na fonte oficial.
+  </footer>
+
+  <script src="{% static 'estudos/js/app.js' %}" defer></script>
+</body>
+</html>

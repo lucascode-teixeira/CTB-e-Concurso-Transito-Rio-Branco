@@ -14,7 +14,7 @@ python manage.py migrate
 python manage.py runserver
 ```
 
-Abra http://127.0.0.1:8000/. A página inicial Django é servida pela view em `estudos/views.py`, usa o template `estudos/templates/estudos/index.html` e os arquivos em `estudos/static/estudos/`. A configuração do projeto fica em `config/` e o banco local é SQLite (`db.sqlite3`).
+Abra http://127.0.0.1:8000/. A página inicial Django é servida pela view em `estudos/views.py`. O template `estudos/templates/estudos/index.html` reúne as seções parciais e usa `base.html` como estrutura comum; os estilos e scripts ficam em `estudos/static/estudos/`. A configuração do projeto fica em `config/` e o banco local é SQLite (`db.sqlite3`).
 
 O arquivo `.venv/` contém as dependências da máquina e não deve ser enviado ao Git; `requirements.txt` registra as bibliotecas Python.
 
