@@ -1,6 +1,6 @@
 # CTB e Concurso Trânsito — Rio Branco/AC
 
-Aplicação estática de estudos para concurso público de fiscalização de trânsito em Rio Branco/AC, feita para hospedagem no **GitHub Pages** (sem backend, sem build, sem dependências externas além de links oficiais).
+Aplicação estática de estudos para concurso público de fiscalização de trânsito em Rio Branco/AC, feita para hospedagem no **GitHub Pages** (sem backend, sem build, sem dependências externas além de links oficiais). O HTML, CSS e JavaScript ficam separados em `index.html`, `styles.css` e `app.js`.
 
 ## O que tem
 
@@ -16,15 +16,16 @@ Todo o progresso (marcações, respostas, revisões, plano, rascunho de redaçã
 
 ## Como publicar no GitHub Pages
 
-1. Envie `index.html`, `README.md` e `.nojekyll` para a branch principal do repositório.
+1. Envie `index.html`, `styles.css`, `app.js`, `README.md` e `.nojekyll` para a branch principal do repositório.
 2. No GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch**, branch `main`, pasta `/ (root)`.
 3. Aguarde a publicação e acesse a URL do Pages do repositório.
 
 ## Como atualizar
 
-- **Nova questão:** edite o array `QUESTIONS` no `index.html`. Inclua apenas questões reais e verificáveis, com `src` (banca · ano · cargo), alternativas, `ans` (índice da correta, começando em 0) e `why` citando o artigo/resolução do gabarito.
+- **Nova questão:** edite o array `QUESTIONS` em `app.js`. Inclua apenas questões reais e verificáveis, com `src` (banca · ano · cargo), alternativas, `ans` (índice da correta, começando em 0) e `why` citando o artigo/resolução do gabarito.
 - **Novo edital:** atualize a referência na aba Edital e, se o conteúdo programático mudar, ajuste os arrays `SUBJECTS` e `ROTATION`.
-- **Diário Oficial:** atualize a “última edição registrada” na aba Diário quando conferir uma edição nova.
+- **Estilos:** ajuste a aparência em `styles.css`.
+- **Diário Oficial:** consulte a edição atual na fonte oficial, acessível pela aba Diário.
 - **CTB:** o texto não é copiado para cá — a página sempre aponta para o compilado oficial do Planalto, que já vem atualizado.
 
 ## Limitações da versão estática
