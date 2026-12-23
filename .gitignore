@@ -1,0 +1,9 @@
+# Ambiente Python e arquivos locais
+.venv/
+__pycache__/
+*.py[cod]
+db.sqlite3
+.env
+
+# Saída de arquivos estáticos para produção
+staticfiles/
