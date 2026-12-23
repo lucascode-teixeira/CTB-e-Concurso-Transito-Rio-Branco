@@ -110,7 +110,7 @@ ul{padding-left:20px}footer{max-width:980px;margin:0 auto;padding:0 16px 40px;co
 
 <section id="diario">
 <div class="card"><h2>Diário Oficial do Estado do Acre</h2>
-<p>Última edição registrada na criação desta página: <strong>nº 14.422, de 22/12/2026</strong>. Em página estática (GitHub Pages) não há servidor para baixar e filtrar o DOE automaticamente — use os botões abaixo para abrir a fonte oficial e buscar por <em>concurso</em>, <em>DETRAN</em> e <em>edital</em> na edição do dia.</p>
+<p>Esta página não registra automaticamente a edição mais recente. Consulte o portal oficial e use as buscas abaixo para localizar <em>concurso</em>, <em>DETRAN</em> e <em>edital</em>. Em página estática (GitHub Pages), não há servidor para baixar e filtrar o DOE automaticamente.</p>
 <div class="row">
 <a class="btn" target="_blank" rel="noopener" href="https://diario.ac.gov.br/">Abrir / baixar o DOE de hoje</a>
 <a class="btn alt" target="_blank" rel="noopener" href="https://www.google.com/search?q=site%3Adiario.ac.gov.br+concurso+DETRAN">Buscar “concurso DETRAN” no DOE</a>
@@ -138,6 +138,7 @@ S.done=S.done||{};S.answers=S.answers||{};S.reviews=S.reviews||[];S.plan=S.plan|
 const save=()=>localStorage.setItem(KEY,JSON.stringify(S));
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const localDate=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 
 /* Navegação */
 const TABS=[["hoje","Hoje"],["ctb","CTB"],["questoes","Questões"],["materias","Matérias"],["edital","Edital"],["cronograma","Cronograma"],["diario","Diário e notícias"]];
@@ -206,7 +207,15 @@ alts:["Se a NA não for expedida ao proprietário em até 30 dias da infração,
 "O prazo é de 60 dias e, descumprido, a multa é aplicada automaticamente.",
 "O prazo de 30 dias vale só para infrações gravíssimas; nas demais, é de 90 dias.",
 "Não há prazo legal para expedir a NA."],
-ans:0,why:"Art. 281, parágrafo único, II, do CTB (redação atual): não expedida a notificação da autuação em 30 dias, o auto de infração será arquivado e seu registro julgado insubsistente."}];
+ans:0,why:"Art. 281, § 1º, II, do CTB: se a notificação da autuação não for expedida no prazo máximo de 30 dias, o auto será arquivado e o registro julgado insubsistente."},
+{src:"Instituto AOCP · DETRAN-AC 2024 · questão 3359949",topic:"CTB, art. 61 — velocidades sem sinalização",
+q:"Em rodovia de pista simples sem sinalização regulamentadora, qual é a velocidade máxima para automóveis, camionetas, caminhonetes e motocicletas?",
+alts:["80 km/h.","90 km/h.","100 km/h.","110 km/h.","120 km/h."],
+ans:2,why:"Art. 61, § 1º, II, b, do CTB: nas rodovias de pista simples, o limite é 100 km/h para automóveis, camionetas, caminhonetes e motocicletas."},
+{src:"Instituto AOCP · DETRAN-AC 2024 · questão 3359950",topic:"CTB, Anexo I — conceitos e definições",
+q:"Como se chama a distância entre o plano vertical que passa pelos centros das rodas traseiras extremas e o ponto mais recuado do veículo?",
+alts:["Catadióptrico.","Balanço traseiro.","Faixa de domínio.","Ilha.","Interseção."],
+ans:1,why:"O Anexo I do CTB define balanço traseiro como essa distância, considerando os elementos rigidamente fixados ao veículo."}];
 
 /* Renderização de itens marcáveis */
 function itemHTML(id,label){
@@ -223,7 +232,7 @@ function renderSubjects(){$("subjects").innerHTML=SUBJECTS.map(([name,topics],si
 function scheduleReviews(id,label){
 S.reviews=S.reviews.filter(r=>r.id!==id);
 [1,7,30].forEach(days=>{const d=new Date();d.setDate(d.getDate()+days);
-S.reviews.push({id,label,days,date:d.toISOString().slice(0,10)});});
+S.reviews.push({id,label,days,date:localDate(d)});});
 }
 document.body.addEventListener("change",e=>{
 const seen=e.target.dataset&&e.target.dataset.seen, st=e.target.dataset&&e.target.dataset.studied;
@@ -264,7 +273,7 @@ $("editalFile").addEventListener("change",e=>{
 const f=e.target.files[0];if(!f)return;
 const url=URL.createObjectURL(f);const fr=$("editalFrame");
 fr.src=url;fr.style.display="block";
-S.edital={name:f.name,size:f.size,date:new Date().toISOString().slice(0,10)};save();
+S.edital={name:f.name,size:f.size,date:localDate()};save();
 $("editalInfo").innerHTML=`<p><span class="tag done">anexado</span> <strong>${esc(f.name)}</strong> (${(f.size/1024).toFixed(0)} KB) — registrado em ${S.edital.date}. <a href="${url}" download="${esc(f.name)}">Baixar cópia</a></p>`;
 });
 if(S.edital)$("editalInfo").innerHTML=`<p class="mut">Último edital anexado: <strong>${esc(S.edital.name)}</strong> em ${esc(S.edital.date)}. Reanexe o PDF para visualizar.</p>`;
@@ -275,7 +284,7 @@ $("saveEssay").addEventListener("click",()=>{S.essay=$("essay").value;save();
 $("essayInfo").textContent="Salvo neste navegador · "+S.essay.trim().split(/\s+/).filter(Boolean).length+" palavras.";});
 
 /* DOE */
-const today=new Date().toISOString().slice(0,10);
+const today=localDate();
 $("doeSeen").checked=S.doe[today]===true;
 $("doeInfo").textContent=S.doe[today]?"Conferido hoje ("+today+").":"Ainda não conferido hoje.";
 $("doeSeen").addEventListener("change",e=>{S.doe[today]=e.target.checked;save();

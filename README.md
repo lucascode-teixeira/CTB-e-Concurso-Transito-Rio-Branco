@@ -10,7 +10,7 @@ Aplicação estática de estudos para concurso público de fiscalização de tr�
 - **Matérias** — conteúdo programático do Edital nº 001/2024 SEAD/DETRAN-AC (Instituto AOCP): Português, Raciocínio Lógico, Informática, Realidade do Acre (História e Geografia), Direito Constitucional/Administrativo e Conhecimentos Específicos, com treino de redação.
 - **Edital** — área para anexar o PDF do edital e consultar na própria página (o arquivo fica só no navegador; nada é enviado a servidor).
 - **Cronograma** — plano gerado a partir de horas/dia, dias/semana e semanas do ciclo, com distribuição proporcional ao peso das matérias no edital.
-- **Diário e notícias** — atalhos para o Diário Oficial do Estado do Acre (https://diario.ac.gov.br/), buscas filtradas por *concurso/DETRAN/edital* e fontes de notícias. Última edição registrada na criação: nº 14.422, de 22/12/2026.
+- **Diário e notícias** — atalhos para o Diário Oficial do Estado do Acre (https://diario.ac.gov.br/), buscas filtradas por *concurso/DETRAN/edital* e fontes de notícias. A edição mais recente deve ser consultada no portal oficial.
 
 Todo o progresso (marcações, respostas, revisões, plano, rascunho de redação) é salvo no `localStorage` do navegador — funciona offline depois do primeiro carregamento, exceto os links externos oficiais.
 
