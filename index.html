@@ -1,106 +1,348 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CTB e Concurso Trânsito Rio Branco</title>
-<meta name="description" content="Estudos para concurso de fiscalização de trânsito em Rio Branco/AC: CTB (Lei 9.503/1997), questões reais de bancas, matérias-base, edital, cronograma e Diário Oficial do Acre.">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CTB e Concurso Trânsito Rio Branco</title>
+  <meta
+    name="description"
+    content="Estudos para concurso de fiscalização de trânsito em Rio Branco/AC: CTB (Lei 9.503/1997), questões reais de bancas, matérias-base, edital, cronograma e Diário Oficial do Acre."
+  >
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header>
-<h1>CTB e Concurso Trânsito — Rio Branco/AC</h1>
-<p>Preparação de longo prazo para concurso de fiscalização de trânsito, com base no CTB (Lei nº 9.503/1997, texto compilado do Planalto) e no conteúdo do Edital nº 001/2024 SEAD/DETRAN-AC (banca Instituto AOCP). Interface limpa, progresso salvo neste navegador.</p>
-</header>
-<nav id="nav"></nav>
-<main>
+  <header>
+    <h1>CTB e Concurso Trânsito — Rio Branco/AC</h1>
+    <p>
+      Preparação de longo prazo para concurso de fiscalização de trânsito, com
+      base no CTB (Lei nº 9.503/1997, texto compilado do Planalto) e no conteúdo
+      do Edital nº 001/2024 SEAD/DETRAN-AC (banca Instituto AOCP). Interface
+      limpa, progresso salvo neste navegador.
+    </p>
+  </header>
 
-<section id="hoje">
-<div class="grid">
-<div class="card"><div class="mut">Progresso de conteúdo</div><div class="big" id="pct">0%</div><div class="bar"><i id="bar"></i></div><small id="pctTxt"></small></div>
-<div class="card"><div class="mut">Questões respondidas</div><div class="big" id="qScore">0/0</div><small>acerto nas questões reais desta página</small></div>
-<div class="card"><div class="mut">Revisões vencendo hoje</div><div class="big" id="revToday">0</div><small>revisão espaçada: 1, 7 e 30 dias após estudar</small></div>
-</div>
-<div class="card"><h2>Referência do concurso</h2>
-<p>O concurso de referência é o do <strong>DETRAN/AC — Edital nº 001/2024 SEAD/DETRAN, de 8 de abril de 2024, banca Instituto AOCP</strong>, com cargo de <strong>Agente de Autoridade de Trânsito</strong> (prova objetiva em 28/07/2024, 60 questões; homologado em dezembro de 2025, com nomeações em 2026). Use-o como espelho de conteúdo até sair um novo edital — e anexe o novo edital na aba <strong>Edital</strong> quando for publicado.</p>
-<div class="row">
-<a class="btn" target="_blank" rel="noopener" href="https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm">Abrir o CTB no Planalto</a>
-<a class="btn alt" target="_blank" rel="noopener" href="https://diario.ac.gov.br/">Diário Oficial do Acre</a>
-</div></div>
-<div class="card"><h2>Próximas revisões</h2><div id="revList"><p class="mut">Marque um capítulo ou tópico como “estudado” para gerar revisões em 1, 7 e 30 dias.</p></div></div>
-</section>
+  <nav id="nav" aria-label="Navegação principal"></nav>
 
-<section id="ctb">
-<div class="card"><h2>Código de Trânsito Brasileiro — Lei nº 9.503/1997</h2>
-<p>Texto oficial compilado: <a target="_blank" rel="noopener" href="https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm">planalto.gov.br — L9503Compilado</a>. Estude capítulo a capítulo na fonte oficial e marque aqui o que já visitou/estudou. Ao marcar “estudado”, o app agenda revisões em 1, 7 e 30 dias.</p></div>
-<div class="card" id="chapters"></div>
-</section>
+  <main>
+    <section id="hoje" aria-label="Painel de hoje">
+      <div class="grid">
+        <div class="card">
+          <div class="mut">Progresso de conteúdo</div>
+          <div class="big" id="pct">0%</div>
+          <div class="bar"><i id="bar"></i></div>
+          <small id="pctTxt"></small>
+        </div>
+        <div class="card">
+          <div class="mut">Questões respondidas</div>
+          <div class="big" id="qScore">0/0</div>
+          <small>acerto nas questões reais desta página</small>
+        </div>
+        <div class="card">
+          <div class="mut">Revisões vencendo hoje</div>
+          <div class="big" id="revToday">0</div>
+          <small>revisão espaçada: 1, 7 e 30 dias após estudar</small>
+        </div>
+      </div>
 
-<section id="questoes">
-<div class="card"><h2>Questões reais de concursos</h2>
-<p>Cada questão indica banca, ano e cargo, com gabarito conferido na legislação. Enunciados resumidos para estudo; a prova completa está nas fontes linkadas. Questão sem verificação não entra nesta lista.</p>
-<p><a target="_blank" rel="noopener" href="https://www.magnaconcursos.com/questoes/concursos/detran-ac-aocp-2024/agente-autoridade-transito">Prova completa DETRAN-AC/AOCP 2024 — Agente de Autoridade de Trânsito (60 questões)</a></p></div>
-<div id="qs"></div>
-</section>
+      <div class="card">
+        <h2>Referência do concurso</h2>
+        <p>
+          O concurso de referência é o do
+          <strong>DETRAN/AC — Edital nº 001/2024 SEAD/DETRAN, de 8 de abril de 2024, banca Instituto AOCP</strong>,
+          com cargo de <strong>Agente de Autoridade de Trânsito</strong> (prova
+          objetiva em 28/07/2024, 60 questões; homologado em dezembro de 2025,
+          com nomeações em 2026). Use-o como espelho de conteúdo até sair um novo
+          edital — e anexe o novo edital na aba <strong>Edital</strong> quando
+          for publicado.
+        </p>
+        <div class="row">
+          <a
+            class="btn"
+            target="_blank"
+            rel="noopener"
+            href="https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+          >Abrir o CTB no Planalto</a>
+          <a
+            class="btn alt"
+            target="_blank"
+            rel="noopener"
+            href="https://diario.ac.gov.br/"
+          >Diário Oficial do Acre</a>
+        </div>
+      </div>
 
-<section id="materias">
-<div class="card"><h2>Matérias-base do Edital 001/2024 SEAD/DETRAN-AC</h2>
-<p class="mut">Distribuição da prova objetiva (60 questões): Português 10 · Raciocínio Lógico e Matemático 5 · Informática 5 · Realidade do Acre 5 · Direito Constitucional e Administrativo 10 · Conhecimentos Específicos 25 (peso 2). Marque os tópicos conforme estudar.</p></div>
-<div id="subjects"></div>
-<div class="card"><h2>Redação — treino</h2>
-<p>Escreva um texto dissertativo sobre um tema de trânsito/segurança viária, com introdução, desenvolvimento e conclusão. Salve rascunhos aqui (ficam neste navegador) e revise coesão, concordância e pontuação.</p>
-<textarea id="essay" rows="9" style="width:100%" placeholder="Tema sugerido: fiscalização de trânsito e preservação da vida nas vias de Rio Branco/AC"></textarea>
-<div class="row" style="margin-top:10px"><button class="btn" id="saveEssay">Salvar rascunho</button><small id="essayInfo"></small></div></div>
-</section>
+      <div class="card">
+        <h2>Próximas revisões</h2>
+        <div id="revList">
+          <p class="mut">
+            Marque um capítulo ou tópico como “estudado” para gerar revisões em
+            1, 7 e 30 dias.
+          </p>
+        </div>
+      </div>
+    </section>
 
-<section id="edital">
-<div class="card"><h2>Edital do concurso</h2>
-<p>Referência atual: <strong>Edital nº 001/2024 SEAD/DETRAN-AC</strong> (Instituto AOCP). Quando sair um novo edital, anexe o PDF aqui para consultar sem sair da página.</p>
-<p><input type="file" id="editalFile" accept="application/pdf"></p>
-<div id="editalInfo"><p class="mut">Nenhum edital anexado nesta sessão.</p></div>
-<iframe id="editalFrame" title="Edital anexado" style="width:100%;height:70vh;border:1px solid var(--line);border-radius:12px;display:none"></iframe>
-<p><small>Por segurança do navegador, o arquivo anexado não é gravado no servidor nem persiste após fechar a aba — apenas o nome/data ficam registrados localmente. Reanexe quando precisar. Nada é enviado para a internet.</small></p></div>
-<div class="card"><h2>Onde acompanhar a publicação</h2><ul>
-<li><a target="_blank" rel="noopener" href="https://diario.ac.gov.br/">Diário Oficial do Estado do Acre</a> — editais estaduais saem aqui.</li>
-<li><a target="_blank" rel="noopener" href="https://www.institutoaocp.org.br/">Instituto AOCP</a> — banca do concurso de 2024.</li>
-<li>Busca rápida: <a target="_blank" rel="noopener" href="https://www.google.com/search?q=concurso+DETRAN+AC+edital+agente+de+autoridade+de+tr%C3%A2nsito">concurso DETRAN AC edital</a></li>
-</ul></div>
-</section>
+    <section id="ctb" aria-label="Código de Trânsito Brasileiro">
+      <div class="card">
+        <h2>Código de Trânsito Brasileiro — Lei nº 9.503/1997</h2>
+        <p>
+          Texto oficial compilado:
+          <a
+            target="_blank"
+            rel="noopener"
+            href="https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+          >planalto.gov.br — L9503Compilado</a>. Estude capítulo a capítulo na
+          fonte oficial e marque aqui o que já visitou/estudou. Ao marcar
+          “estudado”, o app agenda revisões em 1, 7 e 30 dias.
+        </p>
+      </div>
+      <div class="card" id="chapters"></div>
+    </section>
 
-<section id="cronograma">
-<div class="card"><h2>Cronograma e plano de estudo</h2>
-<p>Boas práticas aplicadas: estudo ativo (questões logo após a teoria), revisão espaçada (1/7/30 dias), alternância de matérias e peso maior para Conhecimentos Específicos/CTB, como no edital de referência.</p>
-<div class="row">
-<label>Horas por dia <input type="number" id="hours" min="0.5" max="12" step="0.5" value="2" style="width:80px"></label>
-<label>Dias por semana <input type="number" id="days" min="1" max="7" value="5" style="width:70px"></label>
-<label>Semanas do ciclo <input type="number" id="weeks" min="2" max="52" value="12" style="width:80px"></label>
-<button class="btn" id="genPlan">Gerar cronograma</button>
-</div></div>
-<div class="card" id="plan"><p class="mut">Gere o cronograma para ver a distribuição semanal. Ele fica salvo neste navegador.</p></div>
-</section>
+    <section id="questoes" aria-label="Questões de concursos">
+      <div class="card">
+        <h2>Questões reais de concursos</h2>
+        <p>
+          Cada questão indica banca, ano e cargo, com gabarito conferido na
+          legislação. Enunciados resumidos para estudo; a prova completa está
+          nas fontes linkadas. Questão sem verificação não entra nesta lista.
+        </p>
+        <p>
+          <a
+            target="_blank"
+            rel="noopener"
+            href="https://www.magnaconcursos.com/questoes/concursos/detran-ac-aocp-2024/agente-autoridade-transito"
+          >Prova completa DETRAN-AC/AOCP 2024 — Agente de Autoridade de Trânsito
+            (60 questões)</a>
+        </p>
+      </div>
+      <div id="qs"></div>
+    </section>
 
-<section id="diario">
-<div class="card"><h2>Diário Oficial do Estado do Acre</h2>
-<p>Esta página não registra automaticamente a edição mais recente. Consulte o portal oficial e use as buscas abaixo para localizar <em>concurso</em>, <em>DETRAN</em> e <em>edital</em>. Em página estática (GitHub Pages), não há servidor para baixar e filtrar o DOE automaticamente.</p>
-<div class="row">
-<a class="btn" target="_blank" rel="noopener" href="https://diario.ac.gov.br/">Abrir / baixar o DOE de hoje</a>
-<a class="btn alt" target="_blank" rel="noopener" href="https://www.google.com/search?q=site%3Adiario.ac.gov.br+concurso+DETRAN">Buscar “concurso DETRAN” no DOE</a>
-<a class="btn alt" target="_blank" rel="noopener" href="https://www.google.com/search?q=site%3Adiario.ac.gov.br+edital+concurso+p%C3%BAblico">Buscar “edital concurso” no DOE</a>
-</div>
-<p style="margin-top:14px"><label class="chk"><input type="checkbox" id="doeSeen"> Já conferi a edição de hoje</label> <small id="doeInfo"></small></p></div>
-<div class="card"><h2>Notícias de concurso e dicas de estudo</h2>
-<p>Fontes para acompanhar (links de busca, sempre atuais):</p><ul>
-<li><a target="_blank" rel="noopener" href="https://www.google.com/search?q=concurso+DETRAN+Acre+2026+2027+edital">Notícias: concurso DETRAN Acre</a></li>
-<li><a target="_blank" rel="noopener" href="https://www.google.com/search?q=concurso+agente+de+tr%C3%A2nsito+Rio+Branco+Acre">Notícias: agente de trânsito em Rio Branco</a></li>
-<li><a target="_blank" rel="noopener" href="https://agencia.ac.gov.br/">Agência de Notícias do Acre (oficial)</a></li>
-<li><a target="_blank" rel="noopener" href="https://www.google.com/search?q=dicas+de+estudo+revis%C3%A3o+espa%C3%A7ada+concurso+p%C3%BAblico">Dicas de estudo e revisão espaçada</a></li>
-</ul>
-<p><small>Dica fixa do método: teoria curta → questões da banca → registrar o erro → revisar em 1, 7 e 30 dias. Quem só lê o CTB sem resolver questão não fixa o artigo.</small></p></div>
-</section>
+    <section id="materias" aria-label="Matérias do edital">
+      <div class="card">
+        <h2>Matérias-base do Edital 001/2024 SEAD/DETRAN-AC</h2>
+        <p class="mut">
+          Distribuição da prova objetiva (60 questões): Português 10 ·
+          Raciocínio Lógico e Matemático 5 · Informática 5 · Realidade do Acre 5
+          · Direito Constitucional e Administrativo 10 · Conhecimentos
+          Específicos 25 (peso 2). Marque os tópicos conforme estudar.
+        </p>
+      </div>
+      <div id="subjects"></div>
 
-</main>
-<footer>Fontes: CTB compilado (Planalto) · Edital nº 001/2024 SEAD/DETRAN-AC e conteúdo programático (Instituto AOCP) · Diário Oficial do Estado do Acre (diario.ac.gov.br). Progresso, marcações, plano e rascunhos ficam apenas no localStorage deste navegador. Projeto pessoal de estudos — confira sempre a legislação vigente na fonte oficial.</footer>
+      <div class="card">
+        <h2>Redação — treino</h2>
+        <p>
+          Escreva um texto dissertativo sobre um tema de trânsito/segurança
+          viária, com introdução, desenvolvimento e conclusão. Salve rascunhos
+          aqui (ficam neste navegador) e revise coesão, concordância e
+          pontuação.
+        </p>
+        <label for="essay">Seu rascunho</label>
+        <textarea
+          id="essay"
+          rows="9"
+          style="width: 100%"
+          placeholder="Tema sugerido: fiscalização de trânsito e preservação da vida nas vias de Rio Branco/AC"
+        ></textarea>
+        <div class="row" style="margin-top: 10px">
+          <button class="btn" id="saveEssay">Salvar rascunho</button>
+          <small id="essayInfo"></small>
+        </div>
+      </div>
+    </section>
 
-<script src="app.js" defer></script>
+    <section id="edital" aria-label="Edital do concurso">
+      <div class="card">
+        <h2>Edital do concurso</h2>
+        <p>
+          Referência atual: <strong>Edital nº 001/2024 SEAD/DETRAN-AC</strong>
+          (Instituto AOCP). Quando sair um novo edital, anexe o PDF aqui para
+          consultar sem sair da página.
+        </p>
+        <p>
+          <label for="editalFile">Anexar edital em PDF</label>
+          <input type="file" id="editalFile" accept="application/pdf">
+        </p>
+        <div id="editalInfo">
+          <p class="mut">Nenhum edital anexado nesta sessão.</p>
+        </div>
+        <iframe
+          id="editalFrame"
+          title="Edital anexado"
+          style="width: 100%; height: 70vh; border: 1px solid var(--line); border-radius: 12px; display: none"
+        >Seu navegador não consegue exibir o PDF. Reanexe o arquivo para
+          visualizá-lo.</iframe>
+        <p>
+          <small>
+            Por segurança do navegador, o arquivo anexado não é gravado no
+            servidor nem persiste após fechar a aba — apenas o nome/data ficam
+            registrados localmente. Reanexe quando precisar. Nada é enviado
+            para a internet.
+          </small>
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Onde acompanhar a publicação</h2>
+        <ul>
+          <li>
+            <a target="_blank" rel="noopener" href="https://diario.ac.gov.br/">Diário Oficial do Estado do Acre</a>
+            — editais estaduais saem aqui.
+          </li>
+          <li>
+            <a target="_blank" rel="noopener" href="https://www.institutoaocp.org.br/">Instituto AOCP</a>
+            — banca do concurso de 2024.
+          </li>
+          <li>
+            Busca rápida:
+            <a
+              target="_blank"
+              rel="noopener"
+              href="https://www.google.com/search?q=concurso+DETRAN+AC+edital+agente+de+autoridade+de+tr%C3%A2nsito"
+            >concurso DETRAN AC edital</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="cronograma" aria-label="Cronograma de estudos">
+      <div class="card">
+        <h2>Cronograma e plano de estudo</h2>
+        <p>
+          Boas práticas aplicadas: estudo ativo (questões logo após a teoria),
+          revisão espaçada (1/7/30 dias), alternância de matérias e peso maior
+          para Conhecimentos Específicos/CTB, como no edital de referência.
+        </p>
+        <div class="row">
+          <label>
+            Horas por dia
+            <input
+              type="number"
+              id="hours"
+              min="0.5"
+              max="12"
+              step="0.5"
+              value="2"
+              style="width: 80px"
+            >
+          </label>
+          <label>
+            Dias por semana
+            <input
+              type="number"
+              id="days"
+              min="1"
+              max="7"
+              value="5"
+              style="width: 70px"
+            >
+          </label>
+          <label>
+            Semanas do ciclo
+            <input
+              type="number"
+              id="weeks"
+              min="2"
+              max="52"
+              value="12"
+              style="width: 80px"
+            >
+          </label>
+          <button class="btn" id="genPlan">Gerar cronograma</button>
+        </div>
+      </div>
+      <div class="card" id="plan">
+        <p class="mut">
+          Gere o cronograma para ver a distribuição semanal. Ele fica salvo
+          neste navegador.
+        </p>
+      </div>
+    </section>
+
+    <section id="diario" aria-label="Diário oficial e notícias">
+      <div class="card">
+        <h2>Diário Oficial do Estado do Acre</h2>
+        <p>
+          Esta página não registra automaticamente a edição mais recente.
+          Consulte o portal oficial e use as buscas abaixo para localizar
+          <em>concurso</em>, <em>DETRAN</em> e <em>edital</em>. Em página estática
+          (GitHub Pages), não há servidor para baixar e filtrar o DOE
+          automaticamente.
+        </p>
+        <div class="row">
+          <a class="btn" target="_blank" rel="noopener" href="https://diario.ac.gov.br/">Abrir / baixar o DOE de hoje</a>
+          <a
+            class="btn alt"
+            target="_blank"
+            rel="noopener"
+            href="https://www.google.com/search?q=site%3Adiario.ac.gov.br+concurso+DETRAN"
+          >Buscar “concurso DETRAN” no DOE</a>
+          <a
+            class="btn alt"
+            target="_blank"
+            rel="noopener"
+            href="https://www.google.com/search?q=site%3Adiario.ac.gov.br+edital+concurso+p%C3%BAblico"
+          >Buscar “edital concurso” no DOE</a>
+        </div>
+        <p style="margin-top: 14px">
+          <label class="chk">
+            <input type="checkbox" id="doeSeen">
+            Já conferi a edição de hoje
+          </label>
+          <small id="doeInfo"></small>
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Notícias de concurso e dicas de estudo</h2>
+        <p>Fontes para acompanhar (links de busca, sempre atuais):</p>
+        <ul>
+          <li>
+            <a
+              target="_blank"
+              rel="noopener"
+              href="https://www.google.com/search?q=concurso+DETRAN+Acre+2026+2027+edital"
+            >Notícias: concurso DETRAN Acre</a>
+          </li>
+          <li>
+            <a
+              target="_blank"
+              rel="noopener"
+              href="https://www.google.com/search?q=concurso+agente+de+tr%C3%A2nsito+Rio+Branco+Acre"
+            >Notícias: agente de trânsito em Rio Branco</a>
+          </li>
+          <li>
+            <a target="_blank" rel="noopener" href="https://agencia.ac.gov.br/">Agência de Notícias do Acre (oficial)</a>
+          </li>
+          <li>
+            <a
+              target="_blank"
+              rel="noopener"
+              href="https://www.google.com/search?q=dicas+de+estudo+revis%C3%A3o+espa%C3%A7ada+concurso+p%C3%BAblico"
+            >Dicas de estudo e revisão espaçada</a>
+          </li>
+        </ul>
+        <p>
+          <small>
+            Dica fixa do método: teoria curta → questões da banca → registrar o
+            erro → revisar em 1, 7 e 30 dias. Quem só lê o CTB sem resolver
+            questão não fixa o artigo.
+          </small>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Fontes: CTB compilado (Planalto) · Edital nº 001/2024 SEAD/DETRAN-AC e
+    conteúdo programático (Instituto AOCP) · Diário Oficial do Estado do Acre
+    (diario.ac.gov.br). Progresso, marcações, plano e rascunhos ficam apenas no
+    localStorage deste navegador. Projeto pessoal de estudos — confira sempre a
+    legislação vigente na fonte oficial.
+  </footer>
+
+  <script src="app.js" defer></script>
 </body>
 </html>
