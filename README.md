@@ -5,7 +5,7 @@ Aplicação estática de estudos para concurso público de fiscalização de tr�
 ## O que tem
 
 - **Hoje** — progresso, acertos em questões e revisões vencendo (revisão espaçada de 1, 7 e 30 dias).
-- **CTB** — capítulos da Lei nº 9.503/1997 com marcação *visitado/estudado*, ligando para o texto compilado oficial do Planalto: https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+- **CTB** — capítulos da Lei nº 9.503/1997 com marcação *visitado/estudado*, ligando para o texto compilado oficial do Planalto: https://ctbdigital.com.br/artigo/art1/
 - **Questões** — questões reais de concursos, com banca/ano/cargo e gabarito conferido na legislação (enunciados resumidos para estudo, com link para a prova completa). Questão sem verificação não entra na lista.
 - **Matérias** — conteúdo programático do Edital nº 001/2024 SEAD/DETRAN-AC (Instituto AOCP): Português, Raciocínio Lógico, Informática, Realidade do Acre (História e Geografia), Direito Constitucional/Administrativo e Conhecimentos Específicos, com treino de redação.
 - **Edital** — área para anexar o PDF do edital e consultar na própria página (o arquivo fica só no navegador; nada é enviado a servidor).
